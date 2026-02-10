@@ -2,13 +2,13 @@
 
 [![ESP32](https://img.shields.io/badge/ESP32-IoT-red.svg)](https://www.espressif.com/)
 [![Arduino](https://img.shields.io/badge/Arduino-Compatible-00979D.svg)](https://www.arduino.cc/)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 
 Firmware ESP32 untuk sistem monitoring dan kontrol akuarium ikan guppy dengan fitur auto pH treatment dan auto feeding menggunakan servo 180°.
 
 ## 🔗 Related Repositories
 
-- **📊 Web Dashboard**: [Guppy Monitoring Dashboard](https://github.com/yourusername/guppy-monitoring-dashboard)
+- **📊 Web Dashboard**: [Guppy Monitoring Dashboard](https://github.com/malik-hakim/dasboard-monitoring-aquarium-berbasis-iot)
   - Flask server, REST API, dan web interface
   - Real-time monitoring dan data visualization
   - Configuration management untuk feeding system
@@ -1026,5 +1026,5 @@ ESP32 (Client)                         Server (Flask)
 
 ⭐ Star this project if you find it useful!
 
-[Dashboard](https://github.com/yourusername/guppy-monitoring-dashboard) 
+[Dashboard](https://github.com/malik-hakim/dasboard-monitoring-aquarium-berbasis-iot) 
 </div>
